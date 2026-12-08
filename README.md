@@ -19,7 +19,7 @@ Intended to use on a NAS or homelab server.
 - [ ] [SoundCloud](https://soundcloud.com)
 - [ ] [Spotify](https://spotify.com)
 - [ ] [Tidal](https://tidal.com/)
-- [X] [Telegram bot](#telegram-bot-configuration) (not streaming service, but allows you to download music from
+- [X] [Telegram bot](https://telegram.org) (not streaming service, but allows you to download music from
   Telegram)
 
 > ℹ️ Other services will be added some time later, stay tuned!

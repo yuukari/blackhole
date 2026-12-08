@@ -143,7 +143,7 @@ export class TelegramBotProvider implements Provider {
         }
 
         // Prepare paths for temporary file
-        const tempFilename = path.join(this.mediaPath, '.temp', id)
+        const tempFilename = path.join(this.mediaPath, this.config.directoryName, '.temp', id)
         await mkdir(path.dirname(tempFilename), {recursive: true})
 
         // Download content to temporary file and normalize tags
