@@ -3,6 +3,10 @@
 blackhole is a small util that syncing and sucking (downloading) your music from streaming services to local storage.
 Intended to use on a NAS or homelab server.
 
+[![Docker Image Version](https://img.shields.io/docker/v/iamyuukari/blackhole?style=for-the-badge&logo=docker&logoColor=white&color=blue)](https://hub.docker.com/r/iamyuukari/blackhole)
+[![Docker Image Size](https://img.shields.io/docker/image-size/iamyuukari/blackhole?style=for-the-badge&logo=docker&logoColor=white&color=blue)](https://hub.docker.com/r/iamyuukari/blackhole)
+[![Docker Image Last Updated](https://img.shields.io/docker/last-updated/iamyuukari/blackhole?style=for-the-badge&logo=docker&logoColor=white&color=blue)](https://hub.docker.com/r/iamyuukari/blackhole)
+
 ## ✨ Features
 
 - Automatic syncing and downloading your tracks and albums marked as "favourites"
